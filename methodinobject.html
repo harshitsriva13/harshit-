@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student = 
+{
+    name: "John",
+    age: 21,
+    course: "B.Tech",
+    details:function(){
+        return(this.name+"<br>"+this.age+"<br>"+this.course)
+    }
+};
+document.write(student.details())
+
+
+
+    let students = 
+{
+    name: "John",
+    age: 21,
+    course: "B.Tech",
+    details:function(){
+        return(this.name+"<br>"+this.age+"<br>"+this.course)
+    }
+}
+let a=student.details();
+document.write(a)
+    </script>
+</body>
+</html>

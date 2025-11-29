@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body style="background-color: darkgray ;">
+    <center>
+        <h1 style="text-align:center; color: rgb(17, 233, 233); background-color: black;">Forms in HtML</h1>
+    </center>
+    <form action="submit.php" method="post">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="Username"><b> Username:</b></label>
+            <input type="text" placeholder="Harshit"> <br> <br>
+            <label for="Password"><b>Password :</b></label>
+            <input type="password"> <br><br>
+            <label for="Email"><b>Email ID :</b></label>
+            <input type="email"> <br> <br>
+            <label for="Age"><b>Age :</b></label>
+            <input type="number" min="1" max="100"> <br><br>
+            <label for="Gender"><b>Gender</b></label>
+            <input type="radio">Male
+            <input type="radio">Female <br><br>
+            <label for="Hobies"><b>Hobies :</b></label>
+            <input type="checkbox">Reading
+            <input type="checkbox">Watching Cinema
+            <input type="checkbox">Playing Online Games
+            <input type="checkbox">Sleeping
+            <input type="checkbox">Scrolling <br><br>
+            <label for="CV"> <b>Upload your CV :</b></label>
+            <input type="file"> <br> <br>
+            <label for="Country"><b>Country :</b></label>
+            <select name="Country" id="Country">
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="Newzealand">Newzealand</option>
+            </select> <br><br>
+            <label for="Remarks"><b>Remarks :</b></label>
+            <textarea name="Remarks" id="Remarks" cols="100" rows="10"></textarea><br><br>
+            <button type="submit">Submit</button>
+            <input type="button" value="Submit">
+            <input type="button" value="Clear Remarks">
+
+        </fieldset>
+    </form>
+
+</body>
+
+
+</html>

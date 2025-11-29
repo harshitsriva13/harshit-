@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(134, 172, 245);
+}
+h1{
+    background-color: black;
+    color:whitesmoke;
+    text-align: left;
+    text-indent: 20px;
+    text-transform: uppercase;
+    
+}
+div{
+    background-color: dimgrey;
+    color: khaki;
+    text-align: center;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: lighter;
+    font-style: italic;
+}

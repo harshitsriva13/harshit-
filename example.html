@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="name" placeholder="Enter name"> <br><br>
+    <button onclick="validate()">Submit</button>
+    <p id="msg"></p>
+    <script>
+        function validate(){
+            let n;
+            n=document.getElementById("name").value;
+        if (n===""){
+            document.getElementById("msg").innerHTML="Name Cannot be empty";
+        }
+        else{
+            document.getElementById("msg").innerHTML="Welcome " + n;
+        }
+    }
+    </script>
+</body>
+</html>

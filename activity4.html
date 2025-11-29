@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activit-4</title>
+
+    <style>
+        
+        * {
+            margin: 10;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        
+        body {
+            background-color: #f8f8f8;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        
+        main {
+            flex: 1;
+            background-color: #efefef;
+            padding: 40px 0;
+        }
+
+        
+        .container {
+            margin-left: 60px;        
+            margin-right: 40px;       
+        }
+
+        .about-box {
+            background-color: white;
+            padding: 20px 25px;
+            border-radius: 6px;
+            box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-box h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .about-box p {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .about-box a {
+            font-size: 13px;
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .about-box a:hover {
+            text-decoration: underline;
+        }
+
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Webpage</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="about-box">
+                <h2>About This Page</h2>
+                <p>This is a simple webpage to demonstrate styling and linking.</p>
+                <a href="https://example.com" target="_blank">Visit Example.com</a>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 My Webpage</p>
+    </footer>
+</body>
+</html>

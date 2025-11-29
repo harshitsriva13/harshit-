@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student = 
+{
+    name: "John",
+    age: 21,
+    course: "B.Tech"
+};
+
+document.write(student.name); 
+document.write(student.age);
+document.write(student.course);
+document.write(student["age"]);
+// adding element
+student.Grade="A";
+console.log(student["Grade"]);
+// deleting element
+delete student.age;
+console.log(student.age)
+
+
+    </script>
+</body>
+</html>
